@@ -1,0 +1,1821 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Export to eBay 1.4.0\n"
+"POT-Creation-Date: 2026-12-20T15:13:38+00:00\n"
+"PO-Revision-Date: 2026-12-20 15:13+0000\n"
+"Last-Translator: Export to eBay\n"
+"Language-Team: Export to eBay\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: wc-ebay-connector\n"
+
+#. Plugin Name of the plugin
+#. Author of the plugin
+#: wc-ebay-connector.php
+msgid "Export to eBay"
+msgstr "Export to eBay"
+
+#. Description of the plugin
+#: wc-ebay-connector.php
+msgid ""
+"Publish your WooCommerce products on eBay, keep stock and prices in sync, "
+"and import eBay orders into WooCommerce."
+msgstr ""
+"Veröffentlicht Ihre WooCommerce-Produkte bei eBay, hält Bestand und Preise "
+"synchron und importiert eBay-Bestellungen in WooCommerce."
+
+#. translators: %s: reason.
+#: includes/class-wcec-account-deletion.php:101
+msgid "eBay account deletion notification ignored: %s"
+msgstr "eBay-Benachrichtigung zur Kontolöschung ignoriert: %s"
+
+#: includes/class-wcec-account-deletion.php:116
+msgid "unexpected content"
+msgstr "unerwarteter Inhalt"
+
+#: includes/class-wcec-account-deletion.php:133
+msgid ""
+"Buyer’s personal data removed: their eBay account was closed (eBay "
+"notification)."
+msgstr ""
+"Personenbezogene Daten des Käufers gelöscht: Sein eBay-Konto wurde "
+"geschlossen (eBay-Benachrichtigung)."
+
+#. translators: %d: number of orders.
+#: includes/class-wcec-account-deletion.php:138
+msgid "eBay account closed: %d order(s) anonymised."
+msgstr "eBay-Konto geschlossen: %d Bestellung(en) anonymisiert."
+
+#: includes/class-wcec-account-deletion.php:154
+msgid "missing or unreadable signature"
+msgstr "Signatur fehlt oder ist unlesbar"
+
+#: includes/class-wcec-account-deletion.php:162
+msgid "the signature cannot be verified"
+msgstr "die Signatur kann nicht geprüft werden"
+
+#: includes/class-wcec-account-deletion.php:172
+msgid "invalid signature"
+msgstr "ungültige Signatur"
+
+#: includes/class-wcec-account-deletion.php:193
+msgid "public key not found"
+msgstr "öffentlicher Schlüssel nicht gefunden"
+
+#: includes/class-wcec-account.php:149
+msgid "Invalid location ID (letters, digits, - and _ only)."
+msgstr "Ungültige Standort-ID (nur Buchstaben, Ziffern, - und _)."
+
+#: includes/class-wcec-account.php:161
+msgid "Enter at least the country and the postcode (or the city)."
+msgstr "Geben Sie mindestens das Land und die Postleitzahl (oder den Ort) an."
+
+#: includes/class-wcec-account.php:201
+msgid "eBay category tree not found."
+msgstr "eBay-Kategoriebaum nicht gefunden."
+
+#: includes/class-wcec-account.php:252
+msgid "Invalid eBay category number."
+msgstr "Ungültige eBay-Kategorienummer."
+
+#: includes/class-wcec-admin-order.php:56
+msgid "eBay order:"
+msgstr "eBay-Bestellung:"
+
+#: includes/class-wcec-admin-order.php:58
+msgid "Buyer:"
+msgstr "Käufer:"
+
+#: includes/class-wcec-admin-order.php:61
+msgid "Shipment reported to eBay."
+msgstr "Versand an eBay gemeldet."
+
+#: includes/class-wcec-admin-order.php:63
+msgid ""
+"Enter the tracking details, then set the order to “Completed”: eBay is "
+"notified automatically."
+msgstr ""
+"Geben Sie die Sendungsverfolgung ein und setzen Sie die Bestellung auf "
+"„Fertiggestellt“: eBay wird automatisch benachrichtigt."
+
+#: includes/class-wcec-admin-order.php:66
+msgid "Carrier"
+msgstr "Versanddienstleister"
+
+#: includes/class-wcec-admin-order.php:71
+msgid "Tracking number"
+msgstr "Sendungsnummer"
+
+#: includes/class-wcec-admin-product.php:72
+msgid "eBay title (in English)"
+msgstr "eBay-Titel (auf Englisch)"
+
+#: includes/class-wcec-admin-product.php:75
+msgid ""
+"80 characters max. Use the words buyers type: brand, model, product type, "
+"size, colour. Empty = product name."
+msgstr ""
+"Maximal 80 Zeichen. Verwenden Sie die Wörter, nach denen Käufer suchen: "
+"Marke, Modell, Produkttyp, Größe, Farbe. Leer = Produktname."
+
+#: includes/class-wcec-admin-product.php:78
+msgid "eBay description (in English)"
+msgstr "eBay-Beschreibung (auf Englisch)"
+
+#: includes/class-wcec-admin-product.php:79
+msgid ""
+"Empty = product description. HTML allowed. Inserted into the template in "
+"place of {description}."
+msgstr ""
+"Leer = Produktbeschreibung. HTML erlaubt. Wird in der Vorlage anstelle von "
+"{description} eingefügt."
+
+#: includes/class-wcec-admin-product.php:84
+#: includes/class-wcec-admin-product.php:454
+#: includes/class-wcec-admin-product.php:469
+msgid "eBay category"
+msgstr "eBay-Kategorie"
+
+#. translators: %s: category id.
+#: includes/class-wcec-admin-product.php:85
+msgid "default: %s"
+msgstr "Standard: %s"
+
+#. translators: %s: category id.
+#: includes/class-wcec-admin-product.php:85
+msgid "category no."
+msgstr "Kategorienr."
+
+#. translators: %s: category id.
+#: includes/class-wcec-admin-product.php:86
+msgid "Suggest"
+msgstr "Vorschlagen"
+
+#: includes/class-wcec-admin-product.php:90
+msgid "Condition"
+msgstr "Zustand"
+
+#. translators: %s: condition.
+#: includes/class-wcec-admin-product.php:92
+msgid "Default (%s)"
+msgstr "Standard (%s)"
+
+#. translators: %s: currency code.
+#. translators: %s: currency.
+#: includes/class-wcec-admin-product.php:102
+#: includes/class-wcec-admin-product.php:183
+msgid "eBay price (%s)"
+msgstr "eBay-Preis (%s)"
+
+#. translators: %s: price.
+#: includes/class-wcec-admin-product.php:105
+#: includes/class-wcec-admin-product.php:186
+msgid "calculated: %s"
+msgstr "berechnet: %s"
+
+#. translators: %s: price.
+#: includes/class-wcec-admin-product.php:106
+msgid ""
+"Empty = WooCommerce price converted with the rate and markup from the "
+"settings. For a variable product, the eBay price is set on each variation."
+msgstr ""
+"Leer = WooCommerce-Preis, umgerechnet mit Kurs und Aufschlag aus den "
+"Einstellungen. Bei variablen Produkten wird der eBay-Preis pro Variante "
+"festgelegt."
+
+#: includes/class-wcec-admin-product.php:111
+msgid "Item specifics"
+msgstr "Artikelmerkmale (Item specifics)"
+
+#: includes/class-wcec-admin-product.php:112
+msgid "Load the ones the category asks for"
+msgstr "Von der Kategorie verlangte laden"
+
+#: includes/class-wcec-admin-product.php:113
+msgid "+ Add"
+msgstr "+ Hinzufügen"
+
+#: includes/class-wcec-admin-product.php:116
+msgid ""
+"Visible WooCommerce attributes are sent automatically; add what is missing "
+"here (Brand, MPN, Type…), in English. Several values: separate them with "
+"“|”."
+msgstr ""
+"Sichtbare WooCommerce-Attribute werden automatisch übertragen; ergänzen Sie "
+"hier, was fehlt (Brand, MPN, Type…), auf Englisch. Mehrere Werte mit „|“ "
+"trennen."
+
+#: includes/class-wcec-admin-product.php:124
+#: includes/class-wcec-admin-settings.php:72
+msgid "Remove"
+msgstr "Entfernen"
+
+#: includes/class-wcec-admin-product.php:223
+msgid "Live"
+msgstr "Aktiv"
+
+#: includes/class-wcec-admin-product.php:224
+msgid "Ended"
+msgstr "Beendet"
+
+#: includes/class-wcec-admin-product.php:228
+msgid "Not on eBay"
+msgstr "Nicht bei eBay"
+
+#: includes/class-wcec-admin-product.php:245
+msgid "View on eBay"
+msgstr "Bei eBay ansehen"
+
+#. translators: %s: date.
+#: includes/class-wcec-admin-product.php:250
+msgid "Last sent: %s"
+msgstr "Zuletzt übertragen: %s"
+
+#: includes/class-wcec-admin-product.php:253
+msgid "Last error:"
+msgstr "Letzter Fehler:"
+
+#: includes/class-wcec-admin-product.php:256
+msgid "Publish the product in WooCommerce before listing it on eBay."
+msgstr ""
+"Veröffentlichen Sie das Produkt in WooCommerce, bevor Sie es bei eBay "
+"einstellen."
+
+#: includes/class-wcec-admin-product.php:258
+msgid "Update on eBay"
+msgstr "Bei eBay aktualisieren"
+
+#: includes/class-wcec-admin-product.php:258
+msgid "Relist"
+msgstr "Wieder einstellen"
+
+#: includes/class-wcec-admin-product.php:258
+msgid "Publish on eBay"
+msgstr "Bei eBay einstellen"
+
+#: includes/class-wcec-admin-product.php:261
+msgid "End listing"
+msgstr "Angebot beenden"
+
+#: includes/class-wcec-admin-product.php:263
+msgid "Save your changes before sending."
+msgstr "Speichern Sie Ihre Änderungen vor dem Senden."
+
+#: includes/class-wcec-admin-product.php:310
+msgid "Error"
+msgstr "Fehler"
+
+#: includes/class-wcec-admin-product.php:321
+msgid "Publish / update on eBay"
+msgstr "Bei eBay einstellen / aktualisieren"
+
+#: includes/class-wcec-admin-product.php:322
+msgid "End eBay listing"
+msgstr "eBay-Angebot beenden"
+
+#: includes/class-wcec-admin-product.php:397
+#: includes/class-wcec-admin-settings.php:941 includes/class-wcec-ajax.php:33
+msgid "Access denied."
+msgstr "Zugriff verweigert."
+
+#: includes/class-wcec-admin-product.php:405
+msgid ""
+"This request has expired: select the products and apply the bulk action "
+"again."
+msgstr ""
+"Diese Anfrage ist abgelaufen: Wählen Sie die Produkte aus und wenden Sie die"
+" Massenaktion erneut an."
+
+#: includes/class-wcec-admin-product.php:424 includes/class-wcec-ajax.php:78
+msgid "Nothing was sent to eBay yet."
+msgstr "Es wurde noch nichts an eBay gesendet."
+
+#. translators: %d: number of products.
+#: includes/class-wcec-admin-product.php:428
+msgid "Send the %d product anyway"
+msgid_plural "Send the %d products anyway"
+msgstr[0] "Das Produkt trotzdem senden"
+msgstr[1] "Die %d Produkte trotzdem senden"
+
+#. translators: %d: number of products.
+#: includes/class-wcec-admin-product.php:442
+msgid ""
+"%d product sent to eBay in the background. The status updates in the “eBay” "
+"column within a minute or two."
+msgid_plural ""
+"%d products sent to eBay in the background. The status updates in the “eBay”"
+" column within a minute or two."
+msgstr[0] ""
+"%d Produkt im Hintergrund an eBay gesendet. Der Status wird in der Spalte "
+"„eBay“ innerhalb von ein bis zwei Minuten aktualisiert."
+msgstr[1] ""
+"%d Produkte im Hintergrund an eBay gesendet. Der Status wird in der Spalte "
+"„eBay“ innerhalb von ein bis zwei Minuten aktualisiert."
+
+#: includes/class-wcec-admin-product.php:456
+#: includes/class-wcec-admin-product.php:472
+msgid ""
+"eBay category number used by default for the products in this category."
+msgstr ""
+"eBay-Kategorienummer, die standardmäßig für die Produkte dieser Kategorie "
+"verwendet wird."
+
+#: includes/class-wcec-admin-settings.php:66
+msgid "Searching…"
+msgstr "Suche…"
+
+#: includes/class-wcec-admin-settings.php:67
+msgid "No suggestion."
+msgstr "Kein Vorschlag."
+
+#: includes/class-wcec-admin-settings.php:68
+msgid "Loading…"
+msgstr "Wird geladen…"
+
+#: includes/class-wcec-admin-settings.php:69
+msgid "Sending to eBay…"
+msgstr "Wird an eBay gesendet…"
+
+#: includes/class-wcec-admin-settings.php:70
+msgid "Enter an eBay category number first."
+msgstr "Geben Sie zuerst eine eBay-Kategorienummer ein."
+
+#: includes/class-wcec-admin-settings.php:71
+msgid "required"
+msgstr "Pflichtangabe"
+
+#: includes/class-wcec-admin-settings.php:73
+msgid "End this listing on eBay?"
+msgstr "Dieses Angebot bei eBay beenden?"
+
+#: includes/class-wcec-admin-settings.php:74
+msgid "Copied!"
+msgstr "Kopiert!"
+
+#: includes/class-wcec-admin-settings.php:75
+msgid "characters"
+msgstr "Zeichen"
+
+#: includes/class-wcec-admin-settings.php:76
+msgid "Publish anyway"
+msgstr "Trotzdem einstellen"
+
+#: includes/class-wcec-admin-settings.php:101
+msgid "Connection"
+msgstr "Verbindung"
+
+#: includes/class-wcec-admin-settings.php:102
+msgid "Listings"
+msgstr "Angebote"
+
+#: includes/class-wcec-admin-settings.php:103
+msgid "Sync & orders"
+msgstr "Synchronisierung & Bestellungen"
+
+#: includes/class-wcec-admin-settings.php:104
+msgid "Debugging"
+msgstr "Fehlersuche"
+
+#: includes/class-wcec-admin-settings.php:113
+msgid "Debugging settings"
+msgstr "Einstellungen zur Fehlersuche"
+
+#: includes/class-wcec-admin-settings.php:134
+msgid ""
+"Your eBay account is connected. Go to the “Listings” tab to choose your "
+"policies and location."
+msgstr ""
+"Ihr eBay-Konto ist verbunden. Wählen Sie im Tab „Angebote“ Ihre "
+"Rahmenbedingungen und den Standort."
+
+#: includes/class-wcec-admin-settings.php:135
+msgid "Authorization was declined on eBay."
+msgstr "Die Autorisierung wurde bei eBay abgelehnt."
+
+#: includes/class-wcec-admin-settings.php:136
+msgid "Connection link expired or invalid. Click “Connect to eBay” again."
+msgstr ""
+"Verbindungslink abgelaufen oder ungültig. Klicken Sie erneut auf „Mit eBay "
+"verbinden“."
+
+#: includes/class-wcec-admin-settings.php:210
+msgid "Last connection check: none yet."
+msgstr "Letzte Verbindungsprüfung: noch keine."
+
+#. translators: 1: date, 2: time.
+#: includes/class-wcec-admin-settings.php:215
+msgid "%1$s at %2$s"
+msgstr "%1$s um %2$s"
+
+#: includes/class-wcec-admin-settings.php:220
+msgid "manual test"
+msgstr "manueller Test"
+
+#: includes/class-wcec-admin-settings.php:221
+msgid "when connecting"
+msgstr "beim Verbinden"
+
+#: includes/class-wcec-admin-settings.php:222
+msgid "automatic, during an exchange with eBay"
+msgstr "automatisch, bei einem Austausch mit eBay"
+
+#. translators: 1: date and time, 2: how the check was made.
+#: includes/class-wcec-admin-settings.php:229
+msgid "Last connection check: %1$s – connection OK (%2$s)."
+msgstr "Letzte Verbindungsprüfung: %1$s – Verbindung OK (%2$s)."
+
+#. translators: 1: date and time, 2: how the check was made, 3: error message.
+#: includes/class-wcec-admin-settings.php:237
+msgid "Last connection check: %1$s – failed (%2$s): %3$s"
+msgstr "Letzte Verbindungsprüfung: %1$s – fehlgeschlagen (%2$s): %3$s"
+
+#: includes/class-wcec-admin-settings.php:256
+msgid "Connection status"
+msgstr "Verbindungsstatus"
+
+#. translators: 1: environment, 2: date.
+#: includes/class-wcec-admin-settings.php:262
+msgid "Connected to eBay (%1$s) since %2$s."
+msgstr "Mit eBay verbunden (%1$s) seit %2$s."
+
+#. translators: %s: date.
+#: includes/class-wcec-admin-settings.php:270
+msgid "Authorization valid until %s (remember to reconnect before then)."
+msgstr ""
+"Autorisierung gültig bis %s (denken Sie daran, sich vorher neu zu "
+"verbinden)."
+
+#: includes/class-wcec-admin-settings.php:278
+msgid "Test connection"
+msgstr "Verbindung testen"
+
+#: includes/class-wcec-admin-settings.php:279
+#: includes/class-wcec-notices.php:63
+msgid "Reconnect"
+msgstr "Neu verbinden"
+
+#: includes/class-wcec-admin-settings.php:280
+msgid "Disconnect"
+msgstr "Trennen"
+
+#: includes/class-wcec-admin-settings.php:283
+msgid "Not connected."
+msgstr "Nicht verbunden."
+
+#: includes/class-wcec-admin-settings.php:290
+msgid "Connect to eBay"
+msgstr "Mit eBay verbinden"
+
+#: includes/class-wcec-admin-settings.php:292
+msgid "First save the credentials of your eBay application below."
+msgstr "Speichern Sie zuerst unten die Zugangsdaten Ihrer eBay-Anwendung."
+
+#: includes/class-wcec-admin-settings.php:299
+msgid "eBay application"
+msgstr "eBay-Anwendung"
+
+#: includes/class-wcec-admin-settings.php:301
+msgid ""
+"Create an application on developer.ebay.com (free), then copy its keys here."
+" Sandbox and Production keys are different."
+msgstr ""
+"Erstellen Sie eine Anwendung auf developer.ebay.com (kostenlos) und kopieren"
+" Sie deren Schlüssel hierher. Sandbox- und Production-Schlüssel sind "
+"verschieden."
+
+#: includes/class-wcec-admin-settings.php:305
+msgid "Environment"
+msgstr "Umgebung"
+
+#: includes/class-wcec-admin-settings.php:311
+msgid "Sandbox (tests, no real sales)"
+msgstr "Sandbox (Tests, keine echten Verkäufe)"
+
+#: includes/class-wcec-admin-settings.php:312
+msgid "Production (real listings)"
+msgstr "Production (echte Angebote)"
+
+#: includes/class-wcec-admin-settings.php:317
+msgid "Changing the environment requires reconnecting."
+msgstr "Ein Wechsel der Umgebung erfordert eine neue Verbindung."
+
+#: includes/class-wcec-admin-settings.php:321
+msgid "App ID (Client ID)"
+msgstr "App ID (Client ID)"
+
+#: includes/class-wcec-admin-settings.php:325
+msgid "Cert ID (Client Secret)"
+msgstr "Cert ID (Client Secret)"
+
+#: includes/class-wcec-admin-settings.php:327
+msgid "•••••••• (saved)"
+msgstr "•••••••• (gespeichert)"
+
+#: includes/class-wcec-admin-settings.php:329
+msgid "Leave empty to keep the saved key."
+msgstr "Leer lassen, um den gespeicherten Schlüssel zu behalten."
+
+#: includes/class-wcec-admin-settings.php:334
+msgid "RuName (eBay Redirect URL name)"
+msgstr "RuName (eBay Redirect URL name)"
+
+#: includes/class-wcec-admin-settings.php:337
+msgid ""
+"On developer.ebay.com: User Tokens > “Get a Token from eBay via Your "
+"Application” > add a Redirect URL. Its name looks like “First_Last-App-SBX-"
+"abcdef”."
+msgstr ""
+"Auf developer.ebay.com: User Tokens > „Get a Token from eBay via Your "
+"Application“ > Redirect URL hinzufügen. Ihr Name sieht etwa so aus: "
+"„Vorname_Nachname-App-SBX-abcdef“."
+
+#: includes/class-wcec-admin-settings.php:341
+msgid "Your auth accepted URL"
+msgstr "Your auth accepted URL"
+
+#: includes/class-wcec-admin-settings.php:344
+msgid ""
+"Paste into the “Your auth accepted URL” field of the Redirect URL (RuName) "
+"on eBay. Click the field to copy."
+msgstr ""
+"In das Feld „Your auth accepted URL“ der Redirect URL (RuName) bei eBay "
+"einfügen. Zum Kopieren in das Feld klicken."
+
+#: includes/class-wcec-admin-settings.php:346
+msgid "Warning: eBay requires an HTTPS address. Enable SSL on your site."
+msgstr ""
+"Achtung: eBay verlangt eine HTTPS-Adresse. Aktivieren Sie SSL auf Ihrer "
+"Website."
+
+#: includes/class-wcec-admin-settings.php:349
+msgid ""
+"Warning: enable “pretty” permalinks (Settings > Permalinks, e.g. “Post "
+"name”) to get an address without “?”, which eBay accepts."
+msgstr ""
+"Achtung: Aktivieren Sie „schöne“ Permalinks (Einstellungen > Permalinks, z. "
+"B. „Beitragsname“), um eine Adresse ohne „?“ zu erhalten, die eBay "
+"akzeptiert."
+
+#: includes/class-wcec-admin-settings.php:354
+msgid "Your auth declined URL"
+msgstr "Your auth declined URL"
+
+#: includes/class-wcec-admin-settings.php:358
+msgid "Your privacy policy URL"
+msgstr "Your privacy policy URL"
+
+#: includes/class-wcec-admin-settings.php:362
+#: includes/class-wcec-admin-settings.php:699
+#: includes/class-wcec-admin-settings.php:810
+#: includes/class-wcec-admin-settings.php:892
+msgid "Save"
+msgstr "Speichern"
+
+#: includes/class-wcec-admin-settings.php:366
+msgid "Account deletion notifications (required in production)"
+msgstr "Benachrichtigungen zur Kontolöschung (für Production erforderlich)"
+
+#: includes/class-wcec-admin-settings.php:367
+msgid ""
+"eBay only activates production keys once this address is validated. On "
+"developer.ebay.com: Application Keys > Notifications (Alerts & "
+"Notifications) > “Marketplace account deletion”: choose “Notifications”, "
+"enter an email address, then paste these two values and save. The plugin "
+"answers eBay’s test automatically and anonymises the orders of buyers who "
+"close their account."
+msgstr ""
+"eBay aktiviert die Production-Schlüssel erst, wenn diese Adresse bestätigt "
+"ist. Auf developer.ebay.com: Application Keys > Notifications (Alerts & "
+"Notifications) > „Marketplace account deletion“: „Notifications“ wählen, "
+"eine E-Mail-Adresse angeben, diese beiden Werte einfügen und speichern. Das "
+"Plugin beantwortet den Test von eBay automatisch und anonymisiert die "
+"Bestellungen von Käufern, die ihr Konto schließen."
+
+#: includes/class-wcec-admin-settings.php:370
+msgid "Marketplace account deletion notification endpoint"
+msgstr "Marketplace account deletion notification endpoint"
+
+#: includes/class-wcec-admin-settings.php:374
+msgid "Verification token"
+msgstr "Verification token"
+
+#. translators: %s: error message.
+#: includes/class-wcec-admin-settings.php:393
+msgid "Selling limits could not be read from eBay: %s"
+msgstr "Die Verkaufslimits konnten nicht von eBay gelesen werden: %s"
+
+#: includes/class-wcec-admin-settings.php:405
+msgid "eBay selling limits:"
+msgstr "eBay-Verkaufslimits:"
+
+#. translators: %s: time.
+#: includes/class-wcec-admin-settings.php:412
+msgid "(read from eBay at %s)"
+msgstr "(um %s von eBay gelesen)"
+
+#: includes/class-wcec-admin-settings.php:420
+msgid ""
+"eBay counts every unit offered in your live listings plus the units sold "
+"this month. Before a publication that would go over, Export to eBay warns "
+"you."
+msgstr ""
+"eBay zählt jede in Ihren aktiven Angeboten angebotene Einheit plus die in "
+"diesem Monat verkauften Einheiten. Vor einer Veröffentlichung, die das Limit"
+" überschreiten würde, warnt Sie Export to eBay."
+
+#: includes/class-wcec-admin-settings.php:426
+msgid "Refresh"
+msgstr "Aktualisieren"
+
+#: includes/class-wcec-admin-settings.php:427
+msgid "See or raise your limits on eBay"
+msgstr "Limits bei eBay ansehen oder erhöhen"
+
+#: includes/class-wcec-admin-settings.php:461
+msgid ""
+"First connect the store to eBay (Connection tab) to load your policies and "
+"locations."
+msgstr ""
+"Verbinden Sie zuerst den Shop mit eBay (Tab Verbindung), um Ihre "
+"Rahmenbedingungen und Standorte zu laden."
+
+#: includes/class-wcec-admin-settings.php:465
+msgid "eBay answered:"
+msgstr "eBay hat geantwortet:"
+
+#: includes/class-wcec-admin-settings.php:466
+msgid ""
+"If your business policies are not enabled, click below, then create them in "
+"My eBay > Account > Business policies."
+msgstr ""
+"Wenn Ihre Rahmenbedingungen („business policies“) nicht aktiviert sind, "
+"klicken Sie unten und erstellen Sie sie dann unter Mein eBay > Konto > "
+"Rahmenbedingungen."
+
+#: includes/class-wcec-admin-settings.php:467
+msgid "Enable business policies on my eBay account"
+msgstr "Rahmenbedingungen in meinem eBay-Konto aktivieren"
+
+#: includes/class-wcec-admin-settings.php:479
+msgid "eBay site and policies"
+msgstr "eBay-Website und Rahmenbedingungen"
+
+#: includes/class-wcec-admin-settings.php:482
+msgid "eBay site"
+msgstr "eBay-Website"
+
+#. translators: 1: currency, 2: language.
+#: includes/class-wcec-admin-settings.php:489
+msgid "Listing currency: %1$s – language: %2$s."
+msgstr "Währung der Angebote: %1$s – Sprache: %2$s."
+
+#: includes/class-wcec-admin-settings.php:499
+msgid "Shipping policy"
+msgstr "Versandbedingungen"
+
+#: includes/class-wcec-admin-settings.php:500
+msgid "Payment policy"
+msgstr "Zahlungsbedingungen"
+
+#: includes/class-wcec-admin-settings.php:501
+msgid "Return policy"
+msgstr "Rücknahmebedingungen"
+
+#: includes/class-wcec-admin-settings.php:510
+#: includes/class-wcec-admin-settings.php:521
+msgid "— Choose —"
+msgstr "— Auswählen —"
+
+#: includes/class-wcec-admin-settings.php:512
+msgid "Policy ID"
+msgstr "ID der Rahmenbedingung"
+
+#: includes/class-wcec-admin-settings.php:518
+msgid "Inventory location"
+msgstr "Lagerstandort"
+
+#: includes/class-wcec-admin-settings.php:524
+msgid "No location found: create one with the form further down."
+msgstr ""
+"Kein Standort gefunden: Erstellen Sie einen mit dem Formular weiter unten."
+
+#: includes/class-wcec-admin-settings.php:530
+msgid "Listing defaults"
+msgstr "Standardwerte für Angebote"
+
+#: includes/class-wcec-admin-settings.php:533
+msgid "Default eBay category"
+msgstr "Standard-eBay-Kategorie"
+
+#: includes/class-wcec-admin-settings.php:536
+msgid ""
+"Category number used when neither the product nor its WooCommerce category "
+"has one. You can also link an eBay category to each WooCommerce category "
+"(Products > Categories)."
+msgstr ""
+"Kategorienummer, die verwendet wird, wenn weder das Produkt noch seine "
+"WooCommerce-Kategorie eine hat. Sie können auch jeder WooCommerce-Kategorie "
+"eine eBay-Kategorie zuordnen (Produkte > Kategorien)."
+
+#: includes/class-wcec-admin-settings.php:540
+msgid "Default condition"
+msgstr "Standardzustand"
+
+#: includes/class-wcec-admin-settings.php:544
+msgid "Manufacturer part number"
+msgstr "Herstellernummer"
+
+#: includes/class-wcec-admin-settings.php:546
+msgid ""
+"Use the product SKU as the manufacturer part number when none is entered"
+msgstr ""
+"Die Artikelnummer (SKU) des Produkts als Herstellernummer verwenden, wenn "
+"keine eingetragen ist"
+
+#. translators: %s: name of the item specific on the selected eBay site.
+#: includes/class-wcec-admin-settings.php:551
+msgid ""
+"Fills the “%s” item specific, which eBay shows to buyers and uses in search."
+" A part number typed in the product’s eBay tab always wins. Live listings "
+"receive it at their next full update (“Update on eBay” button or bulk "
+"action)."
+msgstr ""
+"Füllt das Artikelmerkmal „%s“, das eBay Käufern anzeigt und für die Suche "
+"nutzt. Eine im eBay-Tab des Produkts eingetragene Nummer hat immer Vorrang. "
+"Aktive Angebote erhalten es bei ihrer nächsten vollständigen Aktualisierung "
+"(Schaltfläche „Bei eBay aktualisieren“ oder Massenaktion)."
+
+#: includes/class-wcec-admin-settings.php:559
+msgid "Exchange rate"
+msgstr "Wechselkurs"
+
+#: includes/class-wcec-admin-settings.php:567
+msgid "Automatic – ECB reference rate, updated every day"
+msgstr "Automatisch – EZB-Referenzkurs, täglich aktualisiert"
+
+#: includes/class-wcec-admin-settings.php:568
+msgid "Manual – I enter the rate myself"
+msgstr "Manuell – ich gebe den Kurs selbst ein"
+
+#. translators: 1: store currency, 2: input, 3: eBay currency.
+#: includes/class-wcec-admin-settings.php:577
+msgid "1 %1$s = %2$s %3$s"
+msgstr "1 %1$s = %2$s %3$s"
+
+#: includes/class-wcec-admin-settings.php:584
+msgid "Download today’s ECB rate"
+msgstr "Heutigen EZB-Kurs herunterladen"
+
+#: includes/class-wcec-admin-settings.php:588
+#: includes/class-wcec-rates.php:183
+msgid "Your store and eBay use the same currency: no conversion is needed."
+msgstr ""
+"Ihr Shop und eBay verwenden dieselbe Währung: Es ist keine Umrechnung nötig."
+
+#. translators: %s: link to the ECB XML file.
+#: includes/class-wcec-admin-settings.php:594
+msgid "Source: %s"
+msgstr "Quelle: %s"
+
+#. translators: 1: ECB date, 2: store currency, 3: rate, 4: eBay currency, 5:
+#. download date and time.
+#: includes/class-wcec-admin-settings.php:604
+msgid "ECB rate of %1$s: 1 %2$s = %3$s %4$s (downloaded on %5$s)."
+msgstr "EZB-Kurs vom %1$s: 1 %2$s = %3$s %4$s (heruntergeladen am %5$s)."
+
+#. translators: 1: date and time, 2: error message.
+#: includes/class-wcec-admin-settings.php:619
+msgid "Last download failed (%1$s): %2$s The previous rate is kept."
+msgstr ""
+"Der letzte Download ist fehlgeschlagen (%1$s): %2$s Der bisherige Kurs "
+"bleibt erhalten."
+
+#: includes/class-wcec-admin-settings.php:630
+msgid ""
+"The rate is downloaded every day from the European Central Bank (published "
+"around 4 pm CET). eBay prices are recalculated when it moves by 1% or more."
+msgstr ""
+"Der Kurs wird täglich von der Europäischen Zentralbank heruntergeladen "
+"(Veröffentlichung gegen 16 Uhr MEZ). Die eBay-Preise werden neu berechnet, "
+"wenn er sich um 1 % oder mehr ändert."
+
+#: includes/class-wcec-admin-settings.php:632
+msgid "The button downloads it right away."
+msgstr "Die Schaltfläche lädt ihn sofort herunter."
+
+#. translators: %s: date and time.
+#: includes/class-wcec-admin-settings.php:637
+msgid "Next update: %s."
+msgstr "Nächste Aktualisierung: %s."
+
+#: includes/class-wcec-admin-settings.php:643
+msgid ""
+"Enter the rate yourself, or click the button to fill in today’s ECB rate. "
+"Update it from time to time."
+msgstr ""
+"Geben Sie den Kurs selbst ein oder klicken Sie auf die Schaltfläche, um den "
+"heutigen EZB-Kurs zu übernehmen. Aktualisieren Sie ihn ab und zu."
+
+#: includes/class-wcec-admin-settings.php:651
+msgid "eBay price markup"
+msgstr "Preisaufschlag für eBay"
+
+#: includes/class-wcec-admin-settings.php:654
+msgid ""
+"For example 12 to cover eBay fees. An eBay price entered on a product "
+"replaces this calculation."
+msgstr ""
+"Zum Beispiel 12, um die eBay-Gebühren zu decken. Ein an einem Produkt "
+"eingegebener eBay-Preis ersetzt diese Berechnung."
+
+#: includes/class-wcec-admin-settings.php:658
+msgid "Rounding"
+msgstr "Rundung"
+
+#: includes/class-wcec-admin-settings.php:664
+msgid "None"
+msgstr "Keine"
+
+#: includes/class-wcec-admin-settings.php:665
+msgid "End in .99 (e.g. 24.37 → 24.99)"
+msgstr "Auf ,99 enden (z. B. 24,37 → 24,99)"
+
+#: includes/class-wcec-admin-settings.php:673
+msgid "Quantity when stock is not managed"
+msgstr "Menge, wenn der Bestand nicht verwaltet wird"
+
+#: includes/class-wcec-admin-settings.php:677
+msgid "Maximum quantity shown"
+msgstr "Maximal angezeigte Menge"
+
+#: includes/class-wcec-admin-settings.php:680
+msgid "0 = no limit. Useful to show only a few units at a time."
+msgstr ""
+"0 = keine Begrenzung. Nützlich, um nur wenige Einheiten auf einmal "
+"anzuzeigen."
+
+#: includes/class-wcec-admin-settings.php:685
+msgid "Description template (in English)"
+msgstr "Beschreibungsvorlage (auf Englisch)"
+
+#: includes/class-wcec-admin-settings.php:687
+msgid ""
+"HTML allowed. Scripts and links to other websites are removed automatically "
+"(eBay rules). Variables:"
+msgstr ""
+"HTML erlaubt. Skripte und Links zu anderen Websites werden automatisch "
+"entfernt (eBay-Regeln). Variablen:"
+
+#: includes/class-wcec-admin-settings.php:693
+msgid "Restore the default template when saving"
+msgstr "Beim Speichern die Standardvorlage wiederherstellen"
+
+#: includes/class-wcec-admin-settings.php:695
+msgid "Attribute translation"
+msgstr "Übersetzung der Attribute"
+
+#: includes/class-wcec-admin-settings.php:696
+msgid ""
+"One match per line, “WooCommerce text = eBay text”. Applied to attribute "
+"names and values (e.g. “Couleur = Color”, “Rouge = Red”), essential for "
+"variations on eBay.com."
+msgstr ""
+"Eine Zuordnung pro Zeile, „WooCommerce-Text = eBay-Text“. Gilt für Namen und"
+" Werte der Attribute (z. B. „Farbe = Color“, „Rot = Red“); unverzichtbar für"
+" Varianten auf eBay.com."
+
+#: includes/class-wcec-admin-settings.php:704
+msgid "Create an inventory location"
+msgstr "Lagerstandort erstellen"
+
+#: includes/class-wcec-admin-settings.php:705
+msgid "Address your parcels ship from (shown to buyers as city/country)."
+msgstr ""
+"Adresse, von der Ihre Pakete versendet werden (Käufern als Ort/Land "
+"angezeigt)."
+
+#: includes/class-wcec-admin-settings.php:709
+msgid "ID"
+msgstr "ID"
+
+#: includes/class-wcec-admin-settings.php:710
+msgid "Name"
+msgstr "Name"
+
+#: includes/class-wcec-admin-settings.php:713
+msgid "Address"
+msgstr "Adresse"
+
+#: includes/class-wcec-admin-settings.php:714
+msgid "Postcode"
+msgstr "Postleitzahl"
+
+#: includes/class-wcec-admin-settings.php:715
+msgid "City"
+msgstr "Ort"
+
+#: includes/class-wcec-admin-settings.php:716
+msgid "Country (2-letter code)"
+msgstr "Land (2-stelliger Code)"
+
+#: includes/class-wcec-admin-settings.php:718
+msgid "Create location"
+msgstr "Standort erstellen"
+
+#: includes/class-wcec-admin-settings.php:720
+msgid "Reload policies and locations from eBay"
+msgstr "Rahmenbedingungen und Standorte neu von eBay laden"
+
+#: includes/class-wcec-admin-settings.php:736
+msgid "Products"
+msgstr "Produkte"
+
+#: includes/class-wcec-admin-settings.php:739
+msgid "Stock and price"
+msgstr "Bestand und Preis"
+
+#: includes/class-wcec-admin-settings.php:740
+msgid ""
+"Automatically update stock and price on eBay when they change in WooCommerce"
+msgstr ""
+"Bestand und Preis bei eBay automatisch aktualisieren, wenn sie sich in "
+"WooCommerce ändern"
+
+#: includes/class-wcec-admin-settings.php:743
+msgid "Content"
+msgstr "Inhalt"
+
+#: includes/class-wcec-admin-settings.php:745
+msgid ""
+"Update the whole listing (title, description, photos…) every time the "
+"product is saved"
+msgstr ""
+"Das gesamte Angebot (Titel, Beschreibung, Fotos…) bei jedem Speichern des "
+"Produkts aktualisieren"
+
+#: includes/class-wcec-admin-settings.php:746
+msgid ""
+"Otherwise, use the product’s “Update on eBay” button. eBay allows 250 "
+"revisions per listing per day."
+msgstr ""
+"Andernfalls verwenden Sie die Schaltfläche „Bei eBay aktualisieren“ am "
+"Produkt. eBay erlaubt 250 Änderungen pro Angebot und Tag."
+
+#: includes/class-wcec-admin-settings.php:750
+msgid "Deletion"
+msgstr "Löschen"
+
+#: includes/class-wcec-admin-settings.php:751
+msgid "End the eBay listing when the product is moved to the trash"
+msgstr ""
+"eBay-Angebot beenden, wenn das Produkt in den Papierkorb verschoben wird"
+
+#: includes/class-wcec-admin-settings.php:755
+msgid "eBay orders"
+msgstr "eBay-Bestellungen"
+
+#: includes/class-wcec-admin-settings.php:758
+msgid "Import"
+msgstr "Import"
+
+#: includes/class-wcec-admin-settings.php:760
+msgid "Import eBay orders into WooCommerce"
+msgstr "eBay-Bestellungen in WooCommerce importieren"
+
+#: includes/class-wcec-admin-settings.php:762
+msgid "Every"
+msgstr "Alle"
+
+#: includes/class-wcec-admin-settings.php:764
+msgid "minutes"
+msgstr "Minuten"
+
+#: includes/class-wcec-admin-settings.php:769
+msgid "Ignore orders placed before"
+msgstr "Bestellungen ignorieren, die älter sind als"
+
+#: includes/class-wcec-admin-settings.php:772
+msgid ""
+"Empty = date you connected to eBay. Avoids importing (and destocking) old "
+"sales."
+msgstr ""
+"Leer = Datum der Verbindung mit eBay. Verhindert, dass alte Verkäufe "
+"importiert (und vom Bestand abgezogen) werden."
+
+#: includes/class-wcec-admin-settings.php:776
+msgid "Status of new orders"
+msgstr "Status neuer Bestellungen"
+
+#: includes/class-wcec-admin-settings.php:788
+msgid "WooCommerce stock is reduced on import, then sent back to eBay."
+msgstr ""
+"Der WooCommerce-Bestand wird beim Import reduziert und dann an eBay "
+"zurückgemeldet."
+
+#: includes/class-wcec-admin-settings.php:792
+msgid "Emails"
+msgstr "E-Mails"
+
+#: includes/class-wcec-admin-settings.php:793
+msgid ""
+"Also send WooCommerce emails to the eBay buyer (eBay already notifies them)"
+msgstr ""
+"WooCommerce-E-Mails auch an den eBay-Käufer senden (eBay benachrichtigt ihn "
+"bereits)"
+
+#: includes/class-wcec-admin-settings.php:796
+msgid "Shipping"
+msgstr "Versand"
+
+#: includes/class-wcec-admin-settings.php:798
+msgid ""
+"When an eBay order is set to “Completed”, mark it as shipped on eBay with "
+"the tracking number"
+msgstr ""
+"Wenn eine eBay-Bestellung auf „Fertiggestellt“ gesetzt wird, sie bei eBay "
+"mit der Sendungsnummer als versendet markieren"
+
+#: includes/class-wcec-admin-settings.php:802
+msgid "Default carrier"
+msgstr "Standard-Versanddienstleister"
+
+#: includes/class-wcec-admin-settings.php:806
+msgid ""
+"eBay carrier code used when the order does not specify one (e.g. Colissimo, "
+"LaPoste, Chronopost, DHL, UPS, FedEx, USPS)."
+msgstr ""
+"eBay-Versanddienstleister-Code, falls die Bestellung keinen angibt (z. B. "
+"DHL, Hermes, DPD, UPS, FedEx, USPS)."
+
+#: includes/class-wcec-admin-settings.php:814
+msgid "Manual import"
+msgstr "Manueller Import"
+
+#. translators: %s: date and time.
+#: includes/class-wcec-admin-settings.php:820
+msgid "Last import: %s."
+msgstr "Letzter Import: %s."
+
+#: includes/class-wcec-admin-settings.php:821
+msgid "No import yet."
+msgstr "Noch kein Import."
+
+#. translators: %s: date and time.
+#: includes/class-wcec-admin-settings.php:826
+msgid "Next automatic import: %s."
+msgstr "Nächster automatischer Import: %s."
+
+#. translators: 1: date and time, 2: eBay error message.
+#: includes/class-wcec-admin-settings.php:838
+msgid "Last import attempt failed (%1$s): %2$s"
+msgstr "Letzter Importversuch fehlgeschlagen (%1$s): %2$s"
+
+#. translators: %s: date and time.
+#: includes/class-wcec-admin-settings.php:846
+msgid "Imports have been failing since %s."
+msgstr "Die Importe schlagen seit %s fehl."
+
+#: includes/class-wcec-admin-settings.php:852
+msgid "Import orders now"
+msgstr "Bestellungen jetzt importieren"
+
+#: includes/class-wcec-admin-settings.php:854
+#: includes/class-wcec-admin-settings.php:899
+msgid "View the plugin log"
+msgstr "Plugin-Protokoll anzeigen"
+
+#: includes/class-wcec-admin-settings.php:855
+#: includes/class-wcec-admin-settings.php:900
+msgid "Pending tasks"
+msgstr "Ausstehende Aufgaben"
+
+#: includes/class-wcec-admin-settings.php:874
+#: includes/class-wcec-admin-settings.php:878
+msgid "Debug mode"
+msgstr "Debug-Modus"
+
+#: includes/class-wcec-admin-settings.php:880
+msgid "Log every exchange with eBay and the ECB in detail"
+msgstr "Jeden Austausch mit eBay und der EZB ausführlich protokollieren"
+
+#: includes/class-wcec-admin-settings.php:881
+msgid ""
+"Each request and response is written to a separate log, with its duration "
+"and HTTP status, along with order import decisions and background jobs. "
+"Keys, tokens and buyers’ personal data (names, addresses, emails, phone "
+"numbers) are masked."
+msgstr ""
+"Jede Anfrage und jede Antwort wird mit Dauer und HTTP-Status in ein eigenes "
+"Protokoll geschrieben, zusammen mit den Entscheidungen des Bestellimports "
+"und den Hintergrundaufgaben. Schlüssel, Tokens und personenbezogene Daten "
+"der Käufer (Namen, Adressen, E-Mails, Telefonnummern) werden maskiert."
+
+#: includes/class-wcec-admin-settings.php:885
+msgid "Turn off automatically after"
+msgstr "Automatisch deaktivieren nach"
+
+#: includes/class-wcec-admin-settings.php:888
+msgid ""
+"The detailed log grows quickly: leave debug mode on only while you look into"
+" a problem."
+msgstr ""
+"Das ausführliche Protokoll wächst schnell: Lassen Sie den Debug-Modus nur "
+"aktiv, solange Sie ein Problem untersuchen."
+
+#: includes/class-wcec-admin-settings.php:896
+msgid "Logs and diagnostics"
+msgstr "Protokolle und Diagnose"
+
+#: includes/class-wcec-admin-settings.php:898
+msgid "View the debug log"
+msgstr "Debug-Protokoll anzeigen"
+
+#: includes/class-wcec-admin-settings.php:902
+msgid ""
+"The diagnostic report gathers versions, settings (without keys or tokens), "
+"connection state, scheduled jobs, recent errors and the last log lines in "
+"one text file, ready to send to whoever helps you."
+msgstr ""
+"Der Diagnosebericht fasst Versionen, Einstellungen (ohne Schlüssel und "
+"Tokens), Verbindungsstatus, geplante Aufgaben, aktuelle Fehler und die "
+"letzten Protokollzeilen in einer Textdatei zusammen – bereit zum Versand an "
+"die Person, die Ihnen hilft."
+
+#: includes/class-wcec-admin-settings.php:903
+msgid "Download the diagnostic report"
+msgstr "Diagnosebericht herunterladen"
+
+#: includes/class-wcec-admin-settings.php:1041
+msgid "Debug mode turned on."
+msgstr "Debug-Modus aktiviert."
+
+#: includes/class-wcec-admin-settings.php:1043
+msgid "Debug mode turned off."
+msgstr "Debug-Modus deaktiviert."
+
+#: includes/class-wcec-admin-settings.php:1050
+msgid "Settings saved."
+msgstr "Einstellungen gespeichert."
+
+#. translators: 1: ECB date, 2: store currency, 3: rate, 4: eBay currency.
+#: includes/class-wcec-admin-settings.php:1068
+msgid "ECB rate of %1$s applied: 1 %2$s = %3$s %4$s."
+msgstr "EZB-Kurs vom %1$s übernommen: 1 %2$s = %3$s %4$s."
+
+#: includes/class-wcec-admin-settings.php:1073
+msgid "eBay prices are being updated in the background."
+msgstr "Die eBay-Preise werden im Hintergrund aktualisiert."
+
+#: includes/class-wcec-admin-settings.php:1103
+msgid ""
+"Your live eBay listings keep their current price and quantity: automatic "
+"updates are turned off (Sync & orders tab). Use the bulk action “Publish / "
+"update on eBay” to apply the new settings."
+msgstr ""
+"Ihre aktiven eBay-Angebote behalten Preis und Menge: Die automatische "
+"Aktualisierung ist ausgeschaltet (Tab Synchronisierung & Bestellungen). "
+"Verwenden Sie die Massenaktion „Bei eBay einstellen / aktualisieren“, um die"
+" neuen Einstellungen anzuwenden."
+
+#. translators: %d: number of listings.
+#: includes/class-wcec-admin-settings.php:1110
+msgid ""
+"%d eBay listing is being updated in the background with the new price and "
+"quantity settings."
+msgid_plural ""
+"%d eBay listings are being updated in the background with the new price and "
+"quantity settings."
+msgstr[0] ""
+"%d eBay-Angebot wird im Hintergrund mit den neuen Preis- und "
+"Mengeneinstellungen aktualisiert."
+msgstr[1] ""
+"%d eBay-Angebote werden im Hintergrund mit den neuen Preis- und "
+"Mengeneinstellungen aktualisiert."
+
+#: includes/class-wcec-admin-settings.php:1154
+msgid "Store disconnected from eBay. Existing listings stay online."
+msgstr "Shop von eBay getrennt. Bestehende Angebote bleiben online."
+
+#: includes/class-wcec-admin-settings.php:1164
+msgid "Data reloaded from eBay."
+msgstr "Daten neu von eBay geladen."
+
+#: includes/class-wcec-admin-settings.php:1178
+msgid ""
+"Business policies enabled. Now create your shipping, payment and return "
+"policies in My eBay (they may take a few minutes to appear)."
+msgstr ""
+"Rahmenbedingungen aktiviert. Erstellen Sie jetzt Ihre Versand-, Zahlungs- "
+"und Rücknahmebedingungen in Mein eBay (es kann einige Minuten dauern, bis "
+"sie erscheinen)."
+
+#: includes/class-wcec-admin-settings.php:1203
+msgid "Location created and selected."
+msgstr "Standort erstellt und ausgewählt."
+
+#. translators: 1: created, 2: updated, 3: errors.
+#: includes/class-wcec-admin-settings.php:1220
+msgid "Import finished: %1$d order(s) created, %2$d updated, %3$d error(s)."
+msgstr ""
+"Import abgeschlossen: %1$d Bestellung(en) erstellt, %2$d aktualisiert, %3$d "
+"Fehler."
+
+#: includes/class-wcec-admin-settings.php:1241
+msgid "Connection OK. Business policies are enabled on the account."
+msgstr "Verbindung OK. Die Rahmenbedingungen sind im Konto aktiviert."
+
+#: includes/class-wcec-admin-settings.php:1243
+msgid ""
+"Connection OK, but business policies are not enabled: use the button in the "
+"Listings tab."
+msgstr ""
+"Verbindung OK, aber die Rahmenbedingungen sind nicht aktiviert: Verwenden "
+"Sie die Schaltfläche im Tab Angebote."
+
+#: includes/class-wcec-ajax.php:44
+msgid "Enter a product title."
+msgstr "Geben Sie einen Produkttitel ein."
+
+#. translators: 1: HTTP method, 2: API path, 3: warnings.
+#: includes/class-wcec-api.php:140
+msgid "%1$s %2$s – eBay warnings: %3$s"
+msgstr "%1$s %2$s – eBay-Warnungen: %3$s"
+
+#: includes/class-wcec-api.php:182
+msgid "The PHP SimpleXML extension is missing."
+msgstr "Die PHP-Erweiterung SimpleXML fehlt."
+
+#: includes/class-wcec-auth.php:88
+msgid "First enter the App ID, the Cert ID and the RuName."
+msgstr "Geben Sie zuerst die App ID, die Cert ID und den RuName ein."
+
+#. translators: %s: sandbox or production.
+#: includes/class-wcec-auth.php:142
+msgid "eBay connection established (%s)."
+msgstr "Verbindung mit eBay hergestellt (%s)."
+
+#. translators: %s: error message.
+#: includes/class-wcec-auth.php:177
+msgid "eBay OAuth error: %s"
+msgstr "eBay-OAuth-Fehler: %s"
+
+#. translators: %s: eBay error.
+#: includes/class-wcec-auth.php:178
+msgid "eBay refused the token request: %s"
+msgstr "eBay hat die Token-Anfrage abgelehnt: %s"
+
+#: includes/class-wcec-auth.php:331 includes/class-wcec-lister.php:22
+msgid ""
+"The store is not connected to eBay (WooCommerce > Export to eBay > "
+"Connection)."
+msgstr ""
+"Der Shop ist nicht mit eBay verbunden (WooCommerce > Export to eBay > "
+"Verbindung)."
+
+#: includes/class-wcec-auth.php:340
+msgid "The eBay token cannot be read. Reconnect the store to eBay."
+msgstr ""
+"Das eBay-Token ist nicht lesbar. Verbinden Sie den Shop erneut mit eBay."
+
+#: includes/class-wcec-auth.php:371
+msgid "eBay credentials missing."
+msgstr "eBay-Zugangsdaten fehlen."
+
+#: includes/class-wcec-debug.php:39
+msgid "1 hour"
+msgstr "1 Stunde"
+
+#: includes/class-wcec-debug.php:40
+msgid "24 hours"
+msgstr "24 Stunden"
+
+#: includes/class-wcec-debug.php:41
+msgid "7 days"
+msgstr "7 Tage"
+
+#: includes/class-wcec-debug.php:42
+msgid "Until I turn it off"
+msgstr "Bis ich ihn deaktiviere"
+
+#: includes/class-wcec-debug.php:63
+msgid "Debug mode turned off automatically (time limit reached)."
+msgstr "Debug-Modus automatisch deaktiviert (Zeit abgelaufen)."
+
+#. translators: %d: number of characters left out.
+#: includes/class-wcec-debug.php:115
+msgid "(%d more characters)"
+msgstr "(%d weitere Zeichen)"
+
+#: includes/class-wcec-debug.php:162
+msgid "Debug mode is off."
+msgstr "Der Debug-Modus ist deaktiviert."
+
+#: includes/class-wcec-debug.php:166
+msgid "Debug mode is on, with no time limit."
+msgstr "Der Debug-Modus ist aktiviert, ohne Zeitbegrenzung."
+
+#. translators: %s: date and time.
+#: includes/class-wcec-debug.php:169
+msgid "Debug mode is on until %s."
+msgstr "Der Debug-Modus ist aktiviert bis %s."
+
+#: includes/class-wcec-limits.php:64 includes/class-wcec-orders.php:214
+msgid "The store is not connected to eBay."
+msgstr "Der Shop ist nicht mit eBay verbunden."
+
+#: includes/class-wcec-limits.php:154
+msgid "eBay reports no monthly selling limit for this account."
+msgstr "eBay meldet für dieses Konto kein monatliches Verkaufslimit."
+
+#: includes/class-wcec-limits.php:156 includes/class-wcec-limits.php:308
+msgid "and"
+msgstr "und"
+
+#. translators: %s: number of items.
+#. translators: %s: items left.
+#: includes/class-wcec-limits.php:162 includes/class-wcec-limits.php:176
+#: includes/class-wcec-limits.php:293
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] "%s Artikel"
+msgstr[1] "%s Artikel"
+
+#. translators: %s: monthly limit, e.g. "100 items and 3,000.00 EUR".
+#: includes/class-wcec-limits.php:168
+msgid ""
+"Your monthly selling limit on eBay is %s; what is left this month could not "
+"be read."
+msgstr ""
+"Ihr monatliches Verkaufslimit bei eBay beträgt %s; was diesen Monat noch "
+"übrig ist, konnte nicht gelesen werden."
+
+#. translators: 1: items left, 2: monthly item limit.
+#: includes/class-wcec-limits.php:174
+msgid "%1$s item out of %2$s"
+msgid_plural "%1$s items out of %2$s"
+msgstr[0] "%1$s Artikel von %2$s"
+msgstr[1] "%1$s Artikel von %2$s"
+
+#. translators: 1: value left, 2: monthly value limit.
+#: includes/class-wcec-limits.php:181
+msgid "%1$s out of %2$s"
+msgstr "%1$s von %2$s"
+
+#. translators: %s: what is left, e.g. "17 items out of 100 and 158.73 EUR out
+#. of 3,000.00 EUR".
+#: includes/class-wcec-limits.php:185
+msgid "You can still list %s on eBay this month."
+msgstr "Sie können diesen Monat noch %s bei eBay einstellen."
+
+#. translators: 1: number of items, 2: their value, 3: what is left this
+#. month.
+#: includes/class-wcec-limits.php:300
+msgid ""
+"This adds %1$s item (%2$s) to your eBay listings, but your selling limit "
+"only allows %3$s more this month. eBay will refuse what goes over: lower the"
+" “Maximum quantity shown” (Export to eBay > Listings) or ask eBay for higher"
+" selling limits (My eBay > Selling > Overview)."
+msgid_plural ""
+"This adds %1$s items (%2$s) to your eBay listings, but your selling limit "
+"only allows %3$s more this month. eBay will refuse what goes over: lower the"
+" “Maximum quantity shown” (Export to eBay > Listings) or ask eBay for higher"
+" selling limits (My eBay > Selling > Overview)."
+msgstr[0] ""
+"Damit kommt %1$s Artikel (%2$s) zu Ihren eBay-Angeboten hinzu, Ihr "
+"Verkaufslimit erlaubt diesen Monat aber nur noch %3$s. eBay lehnt ab, was "
+"darüber hinausgeht: Senken Sie die „Maximal angezeigte Menge“ (Export to "
+"eBay > Angebote) oder bitten Sie eBay um höhere Verkaufslimits (Mein eBay > "
+"Verkaufen > Übersicht)."
+msgstr[1] ""
+"Damit kommen %1$s Artikel (%2$s) zu Ihren eBay-Angeboten hinzu, Ihr "
+"Verkaufslimit erlaubt diesen Monat aber nur noch %3$s. eBay lehnt ab, was "
+"darüber hinausgeht: Senken Sie die „Maximal angezeigte Menge“ (Export to "
+"eBay > Angebote) oder bitten Sie eBay um höhere Verkaufslimits (Mein eBay > "
+"Verkaufen > Übersicht)."
+
+#: includes/class-wcec-lister.php:25
+msgid "shipping policy"
+msgstr "Versandbedingungen"
+
+#: includes/class-wcec-lister.php:26
+msgid "payment policy"
+msgstr "Zahlungsbedingungen"
+
+#: includes/class-wcec-lister.php:27
+msgid "return policy"
+msgstr "Rücknahmebedingungen"
+
+#: includes/class-wcec-lister.php:28
+msgid "inventory location"
+msgstr "Lagerstandort"
+
+#. translators: %s: list of missing settings.
+#: includes/class-wcec-lister.php:38
+msgid ""
+"Incomplete eBay settings: %s (WooCommerce > Export to eBay > Listings)."
+msgstr ""
+"Unvollständige eBay-Einstellungen: %s (WooCommerce > Export to eBay > "
+"Angebote)."
+
+#: includes/class-wcec-lister.php:86
+msgid "Only simple and variable products can be published on eBay."
+msgstr ""
+"Nur einfache und variable Produkte können bei eBay eingestellt werden."
+
+#. translators: 1: product id, 2: message.
+#: includes/class-wcec-lister.php:97 includes/class-wcec-lister.php:100
+#: includes/class-wcec-lister.php:138
+msgid "Product #%1$d: %2$s"
+msgstr "Produkt #%1$d: %2$s"
+
+#: includes/class-wcec-lister.php:116
+msgid "Product not found."
+msgstr "Produkt nicht gefunden."
+
+#: includes/class-wcec-lister.php:327
+msgid "eBay did not return an offer ID."
+msgstr "eBay hat keine Angebots-ID zurückgegeben."
+
+#: includes/class-wcec-lister.php:353
+msgid "The product has no price."
+msgstr "Das Produkt hat keinen Preis."
+
+#: includes/class-wcec-lister.php:356 includes/class-wcec-lister.php:428
+msgid ""
+"No eBay category: set it in the product’s eBay tab, on the WooCommerce "
+"category or in the settings."
+msgstr ""
+"Keine eBay-Kategorie: Legen Sie sie im eBay-Tab des Produkts, in der "
+"WooCommerce-Kategorie oder in den Einstellungen fest."
+
+#: includes/class-wcec-lister.php:359 includes/class-wcec-lister.php:431
+msgid ""
+"eBay requires at least one photo of at least 500 px (product image or "
+"gallery)."
+msgstr ""
+"eBay verlangt mindestens ein Foto mit mindestens 500 px (Produktbild oder "
+"Galerie)."
+
+#: includes/class-wcec-lister.php:362
+msgid ""
+"Available quantity is 0: the product must be published, in stock and "
+"purchasable to be listed."
+msgstr ""
+"Verfügbare Menge 0: Das Produkt muss veröffentlicht, auf Lager und kaufbar "
+"sein, um eingestellt zu werden."
+
+#: includes/class-wcec-lister.php:384 includes/class-wcec-lister.php:590
+msgid "eBay listing updated."
+msgstr "eBay-Angebot aktualisiert."
+
+#: includes/class-wcec-lister.php:393 includes/class-wcec-lister.php:590
+msgid "published on eBay."
+msgstr "bei eBay eingestellt."
+
+#: includes/class-wcec-lister.php:395 includes/class-wcec-lister.php:568
+msgid "data sent to eBay (listing not live)."
+msgstr "Daten an eBay gesendet (Angebot nicht aktiv)."
+
+#: includes/class-wcec-lister.php:434
+msgid "This variable product has no attribute “Used for variations”."
+msgstr "Dieses variable Produkt hat kein Attribut „Für Varianten verwendet“."
+
+#. translators: %d: variation id.
+#: includes/class-wcec-lister.php:449
+msgid "Variation #%d skipped: no price."
+msgstr "Variante #%d übersprungen: kein Preis."
+
+#. translators: %d: variation id.
+#: includes/class-wcec-lister.php:462
+msgid ""
+"Variation #%d skipped: same attribute combination as another variation."
+msgstr ""
+"Variante #%d übersprungen: gleiche Attributkombination wie eine andere "
+"Variante."
+
+#: includes/class-wcec-lister.php:484
+msgid ""
+"No variation can be listed (a price and a precise attribute value are "
+"required)."
+msgstr ""
+"Keine Variante kann eingestellt werden (Preis und genauer Attributwert "
+"erforderlich)."
+
+#: includes/class-wcec-lister.php:487
+msgid "All variations are out of stock: nothing to list."
+msgstr "Alle Varianten sind nicht vorrätig: Es gibt nichts einzustellen."
+
+#. translators: 1: SKU, 2: error.
+#: includes/class-wcec-lister.php:513 includes/class-wcec-lister.php:551
+msgid "Variation %1$s: %2$s"
+msgstr "Variante %1$s: %2$s"
+
+#. translators: 1: SKU, 2: error.
+#: includes/class-wcec-lister.php:561
+msgid "Could not remove variation %1$s from eBay: %2$s"
+msgstr "Variante %1$s konnte nicht von eBay entfernt werden: %2$s"
+
+#. translators: 1: result, 2: number of variations.
+#: includes/class-wcec-lister.php:597
+msgid "%1$s (%2$d variations)"
+msgstr "%1$s (%2$d Varianten)"
+
+#. translators: %d: product id.
+#: includes/class-wcec-lister.php:623
+msgid "Product #%d: eBay listing ended."
+msgstr "Produkt #%d: eBay-Angebot beendet."
+
+#: includes/class-wcec-lister.php:627
+msgid "eBay listing ended."
+msgstr "eBay-Angebot beendet."
+
+#: includes/class-wcec-lister.php:672
+msgid "This product has no eBay listing."
+msgstr "Dieses Produkt hat kein eBay-Angebot."
+
+#. translators: %d: product id.
+#: includes/class-wcec-lister.php:772
+msgid "Product #%d: price and stock synced to eBay."
+msgstr "Produkt #%d: Preis und Bestand mit eBay synchronisiert."
+
+#. translators: %s: date.
+#: includes/class-wcec-notices.php:58
+msgid ""
+"the authorization given by your eBay account expires on %s. Reconnect the "
+"store so that syncing continues."
+msgstr ""
+"die Autorisierung Ihres eBay-Kontos läuft am %s ab. Verbinden Sie den Shop "
+"erneut, damit die Synchronisierung weiterläuft."
+
+#: includes/class-wcec-notices.php:64 includes/class-wcec-notices.php:92
+#: includes/class-wcec-notices.php:121
+msgid "eBay:"
+msgstr "eBay:"
+
+#. translators: 1: date and time, 2: eBay error message.
+#: includes/class-wcec-notices.php:85
+msgid "the automatic import of eBay orders has been failing since %1$s: %2$s"
+msgstr ""
+"der automatische Import der eBay-Bestellungen schlägt seit %1$s fehl: %2$s"
+
+#: includes/class-wcec-notices.php:91
+msgid "See details"
+msgstr "Details anzeigen"
+
+#: includes/class-wcec-orders.php:217
+msgid "An import is already running."
+msgstr "Ein Import läuft bereits."
+
+#. translators: 1: eBay order id, 2: error message.
+#: includes/class-wcec-orders.php:261
+msgid "eBay order %1$s: %2$s"
+msgstr "eBay-Bestellung %1$s: %2$s"
+
+#. translators: 1: created orders, 2: updated orders, 3: errors.
+#: includes/class-wcec-orders.php:277
+msgid "eBay order import: %1$d created, %2$d updated, %3$d error(s)."
+msgstr ""
+"Import der eBay-Bestellungen: %1$d erstellt, %2$d aktualisiert, %3$d Fehler."
+
+#: includes/class-wcec-orders.php:415
+msgid "eBay item"
+msgstr "eBay-Artikel"
+
+#: includes/class-wcec-orders.php:421
+msgid "eBay item number"
+msgstr "eBay-Artikelnummer"
+
+#: includes/class-wcec-orders.php:444
+msgid "eBay discount"
+msgstr "eBay-Rabatt"
+
+#: includes/class-wcec-orders.php:467
+msgid "eBay adjustment (taxes/fees)"
+msgstr "eBay-Anpassung (Steuern/Gebühren)"
+
+#. translators: 1: eBay order id, 2: buyer username.
+#: includes/class-wcec-orders.php:479
+msgid "Order imported from eBay (no. %1$s, buyer: %2$s)."
+msgstr "Bestellung von eBay importiert (Nr. %1$s, Käufer: %2$s)."
+
+#. translators: %s: SKUs.
+#: includes/class-wcec-orders.php:485
+msgid "Products not found in the store (stock not reduced): %s."
+msgstr "Produkte im Shop nicht gefunden (Bestand nicht reduziert): %s."
+
+#: includes/class-wcec-orders.php:528
+msgid "Order cancelled on eBay."
+msgstr "Bestellung bei eBay storniert."
+
+#: includes/class-wcec-orders.php:535
+msgid "Order refunded on eBay."
+msgstr "Bestellung bei eBay erstattet."
+
+#: includes/class-wcec-orders.php:544
+msgid "Order marked as shipped on eBay."
+msgstr "Bestellung bei eBay als versendet markiert."
+
+#. translators: %s: eBay error.
+#: includes/class-wcec-orders.php:636
+msgid "eBay: the shipment could not be sent – %s"
+msgstr "eBay: Der Versand konnte nicht gemeldet werden – %s"
+
+#. translators: 1: carrier, 2: tracking number.
+#: includes/class-wcec-orders.php:645
+msgid "eBay: order marked as shipped (%1$s %2$s)."
+msgstr "eBay: Bestellung als versendet markiert (%1$s %2$s)."
+
+#: includes/class-wcec-orders.php:646
+msgid "eBay: order marked as shipped (no tracking number)."
+msgstr "eBay: Bestellung als versendet markiert (ohne Sendungsnummer)."
+
+#: includes/class-wcec-plugin.php:88
+msgid ""
+"Export to eBay requires WooCommerce. Activate WooCommerce to use the plugin."
+msgstr ""
+"Export to eBay benötigt WooCommerce. Aktivieren Sie WooCommerce, um das "
+"Plugin zu verwenden."
+
+#: includes/class-wcec-plugin.php:98
+msgid "Settings"
+msgstr "Einstellungen"
+
+#. translators: %s: image file name.
+#: includes/class-wcec-product-data.php:165
+msgid "Photo skipped because it is too small (under 500 px): %s"
+msgstr "Foto übersprungen, weil sie zu klein ist (unter 500 px): %s"
+
+#. translators: 1: variation id, 2: attribute name.
+#: includes/class-wcec-product-data.php:479
+msgid ""
+"Variation #%1$d uses “Any %2$s”: eBay requires a precise value for each "
+"variation."
+msgstr ""
+"Variante #%1$d verwendet „Beliebige(r) %2$s“: eBay verlangt für jede "
+"Variante einen genauen Wert."
+
+#. translators: %d: HTTP status code.
+#: includes/class-wcec-rates.php:118
+msgid "The ECB server answered with HTTP status %d."
+msgstr "Der EZB-Server hat mit dem HTTP-Status %d geantwortet."
+
+#: includes/class-wcec-rates.php:147
+msgid "The ECB file could not be read (unexpected format)."
+msgstr "Die EZB-Datei konnte nicht gelesen werden (unerwartetes Format)."
+
+#. translators: %s: currency code.
+#: includes/class-wcec-rates.php:168
+msgid "The ECB does not publish a rate for %s: enter the rate manually."
+msgstr ""
+"Die EZB veröffentlicht keinen Kurs für %s: Geben Sie den Kurs manuell ein."
+
+#. translators: 1: new rate, 2: previous rate.
+#: includes/class-wcec-rates.php:191
+msgid ""
+"Rate ignored because it is too far from the previous one (%1$s instead of "
+"%2$s)."
+msgstr ""
+"Kurs ignoriert, weil er zu weit vom vorherigen abweicht (%1$s statt %2$s)."
+
+#. translators: %s: error message.
+#: includes/class-wcec-rates.php:199
+msgid "ECB exchange rate: %s"
+msgstr "EZB-Wechselkurs: %s"
+
+#. translators: 1: date, 2: from currency, 3: rate, 4: to currency.
+#: includes/class-wcec-rates.php:234
+msgid "ECB exchange rate of %1$s: 1 %2$s = %3$s %4$s."
+msgstr "EZB-Wechselkurs vom %1$s: 1 %2$s = %3$s %4$s."
+
+#. translators: %d: number of listings.
+#: includes/class-wcec-rates.php:262
+msgid "Price and quantity settings changed: update queued for %d listing(s)."
+msgstr ""
+"Preis- und Mengeneinstellungen geändert: Aktualisierung für %d Angebot(e) "
+"eingeplant."
+
+#. translators: %d: number of listings.
+#: includes/class-wcec-rates.php:264
+msgid "New exchange rate: price update queued for %d listing(s)."
+msgstr "Neuer Wechselkurs: Preisaktualisierung für %d Angebot(e) eingeplant."
+
+#: includes/class-wcec-settings.php:135
+msgid "eBay.com (United States)"
+msgstr "eBay.com (USA)"
+
+#: includes/class-wcec-settings.php:136
+msgid "eBay.co.uk (United Kingdom)"
+msgstr "eBay.co.uk (Vereinigtes Königreich)"
+
+#: includes/class-wcec-settings.php:137
+msgid "eBay.ca (Canada)"
+msgstr "eBay.ca (Kanada)"
+
+#: includes/class-wcec-settings.php:138
+msgid "eBay.com.au (Australia)"
+msgstr "eBay.com.au (Australien)"
+
+#: includes/class-wcec-settings.php:139
+msgid "eBay.fr (France)"
+msgstr "eBay.fr (Frankreich)"
+
+#: includes/class-wcec-settings.php:140
+msgid "eBay.de (Germany)"
+msgstr "eBay.de (Deutschland)"
+
+#: includes/class-wcec-settings.php:141
+msgid "eBay.it (Italy)"
+msgstr "eBay.it (Italien)"
+
+#: includes/class-wcec-settings.php:142
+msgid "eBay.es (Spain)"
+msgstr "eBay.es (Spanien)"
+
+#: includes/class-wcec-settings.php:242
+msgid "New"
+msgstr "Neu"
+
+#: includes/class-wcec-settings.php:243
+msgid "New other (no original packaging)"
+msgstr "Neu: Sonstige (ohne Originalverpackung)"
+
+#: includes/class-wcec-settings.php:244
+msgid "New with defects"
+msgstr "Neu mit Fehlern"
+
+#: includes/class-wcec-settings.php:245
+msgid "Like new"
+msgstr "Wie neu"
+
+#: includes/class-wcec-settings.php:246
+msgid "Certified refurbished"
+msgstr "Zertifiziert – generalüberholt"
+
+#: includes/class-wcec-settings.php:247
+msgid "Refurbished – excellent"
+msgstr "Generalüberholt – hervorragend"
+
+#: includes/class-wcec-settings.php:248
+msgid "Refurbished – very good"
+msgstr "Generalüberholt – sehr gut"
+
+#: includes/class-wcec-settings.php:249
+msgid "Refurbished – good"
+msgstr "Generalüberholt – gut"
+
+#: includes/class-wcec-settings.php:250
+msgid "Seller refurbished"
+msgstr "Vom Verkäufer generalüberholt"
+
+#: includes/class-wcec-settings.php:251
+msgid "Used – excellent"
+msgstr "Gebraucht – hervorragend"
+
+#: includes/class-wcec-settings.php:252
+msgid "Used – very good"
+msgstr "Gebraucht – sehr gut"
+
+#: includes/class-wcec-settings.php:253
+msgid "Used – good"
+msgstr "Gebraucht – gut"
+
+#: includes/class-wcec-settings.php:254
+msgid "Used – acceptable"
+msgstr "Gebraucht – akzeptabel"
+
+#: includes/class-wcec-settings.php:255
+msgid "For parts or not working"
+msgstr "Als Ersatzteil / defekt"
+
+#. translators: %d: product id.
+#: includes/class-wcec-sync.php:234
+msgid "Product #%d deleted: eBay listing ended."
+msgstr "Produkt #%d gelöscht: eBay-Angebot beendet."
+
+#: includes/class-wcec-template.php:22
+msgid "eBay title (or product name)"
+msgstr "eBay-Titel (oder Produktname)"
+
+#: includes/class-wcec-template.php:23
+msgid "eBay description (or product description)"
+msgstr "eBay-Beschreibung (oder Produktbeschreibung)"
+
+#: includes/class-wcec-template.php:24
+msgid "Product short description"
+msgstr "Kurzbeschreibung des Produkts"
+
+#: includes/class-wcec-template.php:25
+msgid "“Item specifics” table of the attributes"
+msgstr "Tabelle „Item specifics“ der Attribute"
+
+#: includes/class-wcec-template.php:26
+msgid "SKU"
+msgstr "Artikelnummer (SKU)"
+
+#: includes/class-wcec-template.php:27
+msgid "Site name"
+msgstr "Name der Website"

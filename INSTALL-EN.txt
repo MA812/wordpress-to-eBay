@@ -1,0 +1,156 @@
+Export to eBay 1.4.0 - INSTALLATION (ENGLISH)
+=============================================
+
+Publishes your WooCommerce products on eBay, keeps stock and prices in sync,
+and imports eBay orders into WooCommerce.
+
+
+REQUIREMENTS
+------------
+- WordPress 6.4 or later, WooCommerce 8 or later.
+- PHP 7.4 to 8.6.
+- A live website on HTTPS (not a local site), with permalinks enabled:
+  Settings > Permalinks > "Post name".
+- An eBay seller account and a free eBay developer account
+  (https://developer.ebay.com).
+
+
+1. INSTALL THE PLUGIN
+---------------------
+Method A (recommended):
+  1. In WordPress: Plugins > Add New Plugin > Upload Plugin.
+  2. Choose the file wc-ebay-connector.zip, then "Install Now".
+  3. Click "Activate".
+
+Method B (FTP):
+  1. Unzip wc-ebay-connector.zip on your computer.
+  2. Upload the "wc-ebay-connector" folder to wp-content/plugins/.
+  3. Activate the plugin under Plugins.
+
+The WooCommerce > Export to eBay menu appears.
+
+
+2. CREATE THE EBAY APPLICATION (ONCE)
+-------------------------------------
+  1. On https://developer.ebay.com, open "Application Keys".
+  2. Create a Sandbox keyset (for testing). Note the App ID (Client ID)
+     and the Cert ID (Client Secret).
+  3. Under "User Tokens" > "Get a Token from eBay via Your Application",
+     add an "eBay Redirect URL":
+       - Your privacy policy URL, Your auth accepted URL, Your auth declined URL:
+         copy the values shown in WooCommerce > Export to eBay > Connection;
+       - choose OAuth;
+       - note the RuName shown.
+  4. Create a Sandbox test user (the portal's "Sandbox" menu).
+
+
+3. CONNECT THE STORE
+--------------------
+WooCommerce > Export to eBay > Connection tab:
+  1. Environment: Sandbox.
+  2. Paste the App ID, the Cert ID and the RuName, then "Save".
+  3. Click "Connect to eBay" and sign in with your seller account
+     (the test user in Sandbox).
+  4. The "Connection status" box shows the date and time of the last check and
+     its result. It is updated by the "Test connection" button and automatically
+     with every exchange with eBay (order import, listing updates).
+
+
+4. LISTING SETTINGS
+-------------------
+WooCommerce > Export to eBay > Listings tab:
+  - eBay site: eBay.com by default (others: .co.uk, .ca, .com.au, .fr, .de, .it, .es).
+  - Shipping, payment and return policies: if eBay says they are not enabled,
+    click the enable button, then create them in My eBay > Account >
+    Business policies, for the eBay site you chose.
+  - Inventory location: create it with the form at the bottom of the page.
+  - Default eBay category (optional).
+  - Exchange rate:
+      * Automatic: the ECB reference rate (file
+        https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml)
+        is downloaded every day in the late afternoon, after the ECB
+        publishes it around 4 pm CET; eBay prices are recalculated when the rate
+        moves by 1 % or more; if a download fails, the previous rate is kept;
+      * Manual: you enter the rate; the "Download today's ECB rate" button
+        fills it in for you;
+        the same button is also available in automatic mode to force an
+        immediate update.
+  - Markup (for example 12 % to cover eBay fees) and rounding to .99.
+  - Maximum quantity shown: caps the quantity shown on eBay (0 = no cap).
+    Changing the markup, rounding, manual rate or quantities updates live
+    listings automatically.
+  - Manufacturer part number: tick "Use the product SKU…" if your SKUs are the
+    manufacturer's part numbers.
+  - eBay selling limits (box at the top of the tab): items and value you can
+    still list this month. Before a publication that would go over, the plugin
+    warns you and sends nothing without confirmation.
+  - Description template and attribute translation (Couleur = Color...).
+
+
+5. PUBLISH A PRODUCT
+--------------------
+  1. Open a product, "eBay" tab: English title and description, category
+     ("Suggest" button), condition, item specifics
+     ("Load the ones the category asks for" button; fill in the ones marked
+     required).
+  2. Save the product.
+  3. "eBay" box on the right: "Publish on eBay".
+  In bulk: Products > tick them > Bulk actions > "Publish / update on eBay".
+  At least one photo of 500 px or more is required.
+
+
+6. ORDERS AND SHIPPING
+----------------------
+  - Paid eBay orders are imported every 15 minutes (adjustable in the
+    Sync & orders tab); stock is updated everywhere.
+  - To ship: on the order, "eBay" box, enter the carrier and the tracking
+    number, then set the order to "Completed".
+
+
+7. GO LIVE (REAL SALES)
+-----------------------
+  1. Create a Production keyset on developer.ebay.com.
+  2. eBay first requires the account deletion notification: in the portal,
+     "Alerts & Notifications" > "Marketplace account deletion" > "Notifications",
+     enter an email address, then paste the endpoint and verification token
+     shown at the bottom of the plugin's Connection tab.
+  3. Repeat step 2.3 (RuName) with the Production keys.
+  4. In the Connection tab: Environment = Production, paste the new keys,
+     save, then "Connect to eBay".
+  5. Choose policies and location again (they belong to each environment).
+
+
+8. LANGUAGES
+------------
+The interface follows the WordPress language (or your profile language):
+English, French, Spanish, German, Italian. Regional variants (fr_CA, de_CH,
+es_MX...) use the main language. eBay listings stay in the language of the
+texts you enter.
+
+
+9. TROUBLESHOOTING
+------------------
+  - eBay's message is shown in the product's "eBay" box and in the "eBay"
+    column of the product list.
+  - Log: WooCommerce > Status > Logs, source "wc-ebay-connector".
+  - Tasks: WooCommerce > Status > Scheduled Actions, search "wcec".
+  - Debug mode: WooCommerce > Export to eBay > Debugging tab. Tick "Log every
+    exchange with eBay and the ECB in detail" and choose a duration (1 hour, 24
+    hours, 7 days or until you turn it off): every request and response is
+    written to the "wc-ebay-connector-debug" log. Keys, tokens and buyers'
+    personal data are masked. The mode turns itself off when the chosen time is
+    up.
+  - Diagnostic report: same tab, "Download the diagnostic report" button (a text
+    file without keys or tokens, to attach to a support request).
+  - On a low-traffic site, ask your host for a real cron job for WordPress.
+
+
+10. UPDATE AND REMOVAL
+----------------------
+  - Update: Plugins > Add New Plugin > Upload the new zip, then
+    "Replace current with uploaded". Settings are kept.
+  - Deactivating stops syncing; listings stay online.
+  - Deleting removes the settings and keys; product data is kept.
+
+Detailed guide (in French): README.md, in the same folder.
+Version history (in French): CHANGELOG.md, in the same folder.

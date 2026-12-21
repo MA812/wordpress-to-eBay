@@ -1,0 +1,160 @@
+Export to eBay 1.4.0 - INSTALLATION (FRANÇAIS)
+==============================================
+
+Publie vos produits WooCommerce sur eBay, synchronise le stock et les prix,
+et importe les commandes eBay dans WooCommerce.
+
+
+PRÉREQUIS
+---------
+- WordPress 6.4 ou plus, WooCommerce 8 ou plus.
+- PHP 7.4 à 8.6.
+- Un site en ligne et en HTTPS (pas de site en local), avec des permaliens
+  activés : Réglages > Permaliens > « Titre de la publication ».
+- Un compte vendeur eBay et un compte développeur eBay gratuit
+  (https://developer.ebay.com).
+
+
+1. INSTALLER L'EXTENSION
+------------------------
+Méthode A (recommandée) :
+  1. Dans WordPress : Extensions > Ajouter une extension > Téléverser une extension.
+  2. Choisissez le fichier wc-ebay-connector.zip, puis « Installer maintenant ».
+  3. Cliquez sur « Activer ».
+
+Méthode B (FTP) :
+  1. Décompressez wc-ebay-connector.zip sur votre ordinateur.
+  2. Envoyez le dossier « wc-ebay-connector » dans wp-content/plugins/.
+  3. Activez l'extension dans Extensions.
+
+Le menu WooCommerce > Export to eBay apparaît.
+
+
+2. CRÉER L'APPLICATION EBAY (UNE SEULE FOIS)
+--------------------------------------------
+  1. Sur https://developer.ebay.com, ouvrez « Application Keys ».
+  2. Créez un jeu de clés Sandbox (pour tester). Notez l'App ID (Client ID)
+     et le Cert ID (Client Secret).
+  3. Dans « User Tokens » > « Get a Token from eBay via Your Application »,
+     ajoutez une « eBay Redirect URL » :
+       - Your privacy policy URL, Your auth accepted URL, Your auth declined
+         URL : copiez les valeurs affichées dans WooCommerce > Export to eBay >
+         Connexion ;
+       - choisissez OAuth ;
+       - notez le RuName affiché.
+  4. Créez un utilisateur de test Sandbox (menu « Sandbox » du portail).
+
+
+3. CONNECTER LA BOUTIQUE
+------------------------
+WooCommerce > Export to eBay > onglet Connexion :
+  1. Environnement : Sandbox.
+  2. Collez l'App ID, le Cert ID et le RuName, puis « Enregistrer ».
+  3. Cliquez sur « Connecter à eBay » et connectez-vous avec votre compte vendeur
+     (l'utilisateur de test en Sandbox).
+  4. Le cadre « État de la connexion » indique la date et l'heure de la dernière
+     vérification et son résultat. Elle se met à jour avec le bouton « Tester la
+     connexion » et automatiquement à chaque échange avec eBay (import des
+     commandes, mise à jour des annonces).
+
+
+4. RÉGLER LES ANNONCES
+----------------------
+WooCommerce > Export to eBay > onglet Annonces :
+  - Site eBay : eBay.com par défaut (autres : .co.uk, .ca, .com.au, .fr, .de, .it, .es).
+  - Politiques de livraison, paiement et retour : si eBay indique qu'elles ne sont
+    pas activées, cliquez sur le bouton d'activation puis créez-les dans
+    Mon eBay > Compte > Politiques de vente, pour le site eBay choisi.
+  - Emplacement de l'inventaire : créez-le avec le formulaire en bas de page.
+  - Catégorie eBay par défaut (facultatif).
+  - Taux de change :
+      * Automatique : le taux de référence de la BCE (fichier
+        https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml)
+        est téléchargé chaque jour en fin d'après-midi, après sa
+        publication vers 16 h ; les prix eBay sont recalculés si le taux varie
+        de 1 % ou plus ; en cas d'échec, le taux précédent est conservé ;
+      * Manuel : vous saisissez le taux ; le bouton « Télécharger le taux BCE du jour »
+        le remplit pour vous ;
+        le même bouton reste disponible en mode automatique pour forcer une
+        mise à jour immédiate.
+  - Majoration (par exemple 12 % pour couvrir les frais eBay) et arrondi en ,99.
+  - Quantité maximale affichée : plafonne la quantité montrée sur eBay (0 = pas
+    de plafond). Un changement de majoration, d'arrondi, de taux manuel ou de
+    quantité met à jour automatiquement les annonces en ligne.
+  - Numéro de pièce fabricant : cochez « Utiliser l'UGS du produit… » si vos UGS
+    sont les références du fabricant.
+  - Limites de vente eBay (cadre en haut de l'onglet) : objets et montant que
+    vous pouvez encore mettre en vente ce mois-ci. Avant une publication qui
+    dépasserait, l'extension prévient et n'envoie rien sans confirmation.
+  - Modèle de description et traduction des attributs (Couleur = Color…).
+
+
+5. PUBLIER UN PRODUIT
+---------------------
+  1. Ouvrez un produit, onglet « eBay » : titre et description en anglais,
+     catégorie (bouton « Suggérer »), état, caractéristiques
+     (bouton « Charger celles demandées par la catégorie » ; remplissez celles
+     marquées obligatoires).
+  2. Enregistrez le produit.
+  3. Encadré « eBay » à droite : « Publier sur eBay ».
+  En masse : Produits > cochez > Actions groupées > « Publier / mettre à jour sur eBay ».
+  Il faut au moins une photo de 500 px minimum.
+
+
+6. COMMANDES ET EXPÉDITIONS
+---------------------------
+  - Les commandes eBay payées sont importées toutes les 15 minutes (réglable dans
+    l'onglet Synchronisation & commandes) ; le stock est mis à jour partout.
+  - Pour expédier : sur la commande, encadré « eBay », saisissez le transporteur et
+    le numéro de suivi, puis passez la commande à « Terminée ».
+
+
+7. PASSER EN PRODUCTION (VRAIES VENTES)
+---------------------------------------
+  1. Créez un jeu de clés Production sur developer.ebay.com.
+  2. eBay exige d'abord la notification de suppression de compte : dans le portail,
+     « Alerts & Notifications » > « Marketplace account deletion » >
+     « Notifications », indiquez un e-mail, puis collez l'endpoint et le
+     verification token affichés en bas de l'onglet Connexion de l'extension.
+  3. Refaites l'étape 2.3 (RuName) avec les clés Production.
+  4. Dans l'onglet Connexion : Environnement = Production, collez les nouvelles clés,
+     enregistrez, puis « Connecter à eBay ».
+  5. Choisissez à nouveau politiques et emplacement (ils sont propres à chaque
+     environnement).
+
+
+8. LANGUES
+----------
+L'interface suit la langue de WordPress (ou celle de votre profil) : français,
+anglais, espagnol, allemand, italien. Les variantes régionales (fr_CA, de_CH,
+es_MX…) utilisent la langue principale. Les annonces eBay restent dans la langue
+des textes que vous saisissez.
+
+
+9. EN CAS DE PROBLÈME
+---------------------
+  - Le message d'eBay s'affiche dans l'encadré « eBay » du produit et dans la
+    colonne « eBay » de la liste des produits.
+  - Journal : WooCommerce > État > Journaux, source « wc-ebay-connector ».
+  - Tâches : WooCommerce > État > Actions planifiées, recherche « wcec ».
+  - Mode débogage : WooCommerce > Export to eBay > onglet Débogage. Cochez
+    « Journaliser en détail chaque échange avec eBay et la BCE » et choisissez
+    une durée (1 heure, 24 heures, 7 jours ou sans limite) : chaque requête et
+    réponse est écrite dans le journal « wc-ebay-connector-debug ». Clés, jetons
+    et données personnelles des acheteurs sont masqués. Le mode se désactive
+    tout seul à la fin de la durée choisie.
+  - Rapport de diagnostic : même onglet, bouton « Télécharger le rapport de
+    diagnostic » (fichier texte sans clés ni jetons, à joindre à une demande
+    d'aide).
+  - Sur un site peu visité, demandez à votre hébergeur un vrai cron pour WordPress.
+
+
+10. MISE À JOUR ET SUPPRESSION
+------------------------------
+  - Mise à jour : Extensions > Ajouter > Téléverser le nouveau zip, puis
+    « Remplacer la version installée ». Les réglages sont conservés.
+  - Désactiver arrête la synchronisation ; les annonces restent en ligne.
+  - Supprimer efface les réglages et les clés ; les données des produits sont gardées.
+
+Guide détaillé : README.md (dans le même dossier).
+Historique des versions : CHANGELOG.md (dans le même dossier).

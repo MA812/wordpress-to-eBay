@@ -1,0 +1,47 @@
+.wcec-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 4px 20px 12px;
+	margin: 20px 0;
+	max-width: 960px;
+}
+.wcec-inline-form { display: inline-block; margin: 0 6px 6px 0; }
+.wcec-ok { color: #00702a; font-weight: 600; }
+.wcec-ko, .wcec-warn { color: #b32d2e; }
+.wcec-location-form label { display: inline-block; margin: 0 12px 8px 0; }
+.wcec-copied { margin-left: 8px; color: #00702a; }
+.wcec-num { width: 110px; }
+
+/* Product panel */
+.wcec-panel .wcec-wide textarea { width: 80%; min-height: 140px; }
+.wcec-panel .wcec-counter { margin-left: 8px; color: #646970; font-size: 12px; }
+.wcec-panel .wcec-counter.wcec-over { color: #b32d2e; font-weight: 600; }
+.wcec-panel .wcec-suggestions { margin: 0 12px 12px 162px; }
+.wcec-panel .wcec-suggestions ul { margin: 0; }
+.wcec-panel .wcec-suggestions li { margin: 4px 0; }
+.wcec-panel .wcec-aspects-help { padding: 0 20px 8px 162px; color: #646970; font-size: 12px; line-height: 1.5; }
+.wcec-panel table.wcec-aspects { margin: 0 12px 12px 158px; border-collapse: collapse; }
+.wcec-panel table.wcec-aspects td { padding: 2px 4px; vertical-align: middle; }
+.wcec-panel table.wcec-aspects input { width: 220px; }
+.wcec-panel .wcec-req { color: #b32d2e; font-size: 11px; margin-left: 4px; }
+.wcec-remove-aspect { font-size: 18px; text-decoration: none; color: #b32d2e; }
+
+/* Badges & messages */
+.wcec-badge {
+	display: inline-block;
+	padding: 1px 8px;
+	border-radius: 10px;
+	font-size: 12px;
+	line-height: 18px;
+	background: #f0f0f1;
+	color: #50575e;
+	white-space: nowrap;
+}
+.wcec-badge-active { background: #d7f0dd; color: #00702a; }
+.wcec-badge-ended { background: #fcf0e3; color: #8a4b00; }
+.wcec-badge-error { background: #fbe5e5; color: #b32d2e; cursor: help; }
+.wcec-error { background: #fbe5e5; color: #8a1f1f; padding: 6px 8px; border-radius: 3px; margin: 6px 0; word-break: break-word; }
+.wcec-success { background: #d7f0dd; color: #00511f; padding: 6px 8px; border-radius: 3px; margin: 6px 0; }
+.wcec-warnings { margin: 6px 0 0 16px; list-style: disc; color: #8a4b00; }
+.column-wcec { width: 9%; }

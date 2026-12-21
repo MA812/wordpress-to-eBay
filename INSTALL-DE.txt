@@ -1,0 +1,165 @@
+Export to eBay 1.4.0 - INSTALLATION (DEUTSCH)
+=============================================
+
+Stellt Ihre WooCommerce-Produkte bei eBay ein, hält Bestand und Preise synchron
+und importiert eBay-Bestellungen in WooCommerce.
+
+
+VORAUSSETZUNGEN
+---------------
+- WordPress 6.4 oder neuer, WooCommerce 8 oder neuer.
+- PHP 7.4 bis 8.6.
+- Eine öffentlich erreichbare Website mit HTTPS (keine lokale Website) und
+  aktivierten Permalinks: Einstellungen > Permalinks > „Beitragsname“.
+- Ein eBay-Verkäuferkonto und ein kostenloses eBay-Entwicklerkonto
+  (https://developer.ebay.com).
+
+
+1. PLUGIN INSTALLIEREN
+----------------------
+Methode A (empfohlen):
+  1. In WordPress: Plugins > Neues Plugin hinzufügen > Plugin hochladen.
+  2. Datei wc-ebay-connector.zip auswählen, dann „Jetzt installieren“.
+  3. Auf „Aktivieren“ klicken.
+
+Methode B (FTP):
+  1. wc-ebay-connector.zip auf Ihrem Computer entpacken.
+  2. Den Ordner „wc-ebay-connector“ nach wp-content/plugins/ hochladen.
+  3. Das Plugin unter Plugins aktivieren.
+
+Das Menü WooCommerce > Export to eBay erscheint.
+
+
+2. EBAY-ANWENDUNG ERSTELLEN (EINMALIG)
+--------------------------------------
+  1. Auf https://developer.ebay.com „Application Keys“ öffnen.
+  2. Einen Sandbox-Schlüsselsatz (zum Testen) erstellen. App ID (Client ID)
+     und Cert ID (Client Secret) notieren.
+  3. Unter „User Tokens“ > „Get a Token from eBay via Your Application“
+     eine „eBay Redirect URL“ hinzufügen:
+       - Your privacy policy URL, Your auth accepted URL, Your auth declined
+         URL: die unter WooCommerce > Export to eBay > Verbindung angezeigten
+         Werte kopieren;
+       - OAuth wählen;
+       - den angezeigten RuName notieren.
+  4. Einen Sandbox-Testbenutzer anlegen (Menü „Sandbox“ im Portal).
+
+
+3. SHOP VERBINDEN
+-----------------
+WooCommerce > Export to eBay > Tab Verbindung:
+  1. Umgebung: Sandbox.
+  2. App ID, Cert ID und RuName einfügen, dann „Speichern“.
+  3. Auf „Mit eBay verbinden“ klicken und mit Ihrem Verkäuferkonto anmelden
+     (in der Sandbox mit dem Testbenutzer).
+  4. Der Kasten „Verbindungsstatus“ zeigt Datum und Uhrzeit der letzten Prüfung
+     und ihr Ergebnis. Sie wird mit der Schaltfläche „Verbindung testen“ und
+     automatisch bei jedem Austausch mit eBay aktualisiert (Bestellimport,
+     Aktualisierung der Angebote).
+
+
+4. EINSTELLUNGEN FÜR ANGEBOTE
+-----------------------------
+WooCommerce > Export to eBay > Tab Angebote:
+  - eBay-Website: standardmäßig eBay.com (weitere: .co.uk, .ca, .com.au, .fr,
+    .de, .it, .es).
+  - Versand-, Zahlungs- und Rücknahmebedingungen: Meldet eBay, dass sie nicht
+    aktiviert sind, auf die Aktivierungsschaltfläche klicken und sie dann unter
+    Mein eBay > Konto > Rahmenbedingungen für die gewählte eBay-Website erstellen.
+  - Lagerstandort: mit dem Formular unten auf der Seite erstellen.
+  - Standard-eBay-Kategorie (optional).
+  - Wechselkurs:
+      * Automatisch: Der EZB-Referenzkurs (Datei
+        https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml)
+        wird täglich am späten Nachmittag heruntergeladen, nachdem die
+        EZB ihn gegen 16 Uhr MEZ veröffentlicht hat; die eBay-Preise werden neu
+        berechnet, wenn sich der Kurs um 1 % oder mehr ändert; schlägt ein
+        Download fehl, bleibt der bisherige Kurs erhalten;
+      * Manuell: Sie geben den Kurs selbst ein; die Schaltfläche
+        „Heutigen EZB-Kurs herunterladen“ trägt ihn für Sie ein;
+        dieselbe Schaltfläche steht auch im automatischen Modus zur Verfügung,
+        um sofort zu aktualisieren.
+  - Aufschlag (zum Beispiel 12 % für die eBay-Gebühren) und Rundung auf ,99.
+  - Maximal angezeigte Menge: begrenzt die bei eBay angezeigte Menge (0 = keine
+    Grenze). Wenn Sie Aufschlag, Rundung, manuellen Kurs oder Mengen ändern,
+    werden aktive Angebote automatisch aktualisiert.
+  - Herstellernummer: Kreuzen Sie „Die Artikelnummer (SKU) des Produkts…“ an,
+    wenn Ihre SKUs die Herstellernummern sind.
+  - eBay-Verkaufslimits (Kasten oben im Tab): Artikel und Betrag, die Sie diesen
+    Monat noch einstellen können. Vor einer Veröffentlichung, die das Limit
+    überschreiten würde, warnt das Plugin und sendet nichts ohne Bestätigung.
+  - Beschreibungsvorlage und Übersetzung der Attribute (Farbe = Color ...).
+
+
+5. EIN PRODUKT EINSTELLEN
+-------------------------
+  1. Ein Produkt öffnen, Tab „eBay“: englischer Titel und englische
+     Beschreibung, Kategorie (Schaltfläche „Vorschlagen“), Zustand,
+     Artikelmerkmale (Schaltfläche „Von der Kategorie verlangte laden“;
+     die als Pflichtangabe markierten ausfüllen).
+  2. Das Produkt speichern.
+  3. Box „eBay“ rechts: „Bei eBay einstellen“.
+  Mehrere auf einmal: Produkte > ankreuzen > Mehrfachaktionen >
+  „Bei eBay einstellen / aktualisieren“.
+  Mindestens ein Foto mit 500 px oder mehr ist erforderlich.
+
+
+6. BESTELLUNGEN UND VERSAND
+---------------------------
+  - Bezahlte eBay-Bestellungen werden alle 15 Minuten importiert (einstellbar im
+    Tab Synchronisierung & Bestellungen); der Bestand wird überall aktualisiert.
+  - Versenden: In der Bestellung in der Box „eBay“ Versanddienstleister und
+    Sendungsnummer eingeben und die Bestellung auf „Fertiggestellt“ setzen.
+
+
+7. LIVE GEHEN (ECHTE VERKÄUFE)
+------------------------------
+  1. Auf developer.ebay.com einen Production-Schlüsselsatz erstellen.
+  2. eBay verlangt zuerst die Benachrichtigung zur Kontolöschung: im Portal
+     „Alerts & Notifications“ > „Marketplace account deletion“ > „Notifications“,
+     eine E-Mail-Adresse angeben, dann den Endpoint und den Verification token
+     einfügen, die unten im Tab Verbindung des Plugins angezeigt werden.
+  3. Schritt 2.3 (RuName) mit den Production-Schlüsseln wiederholen.
+  4. Im Tab Verbindung: Umgebung = Production, die neuen Schlüssel einfügen,
+     speichern, dann „Mit eBay verbinden“.
+  5. Rahmenbedingungen und Standort erneut wählen (sie gehören jeweils zu einer
+     Umgebung).
+
+
+8. SPRACHEN
+-----------
+Die Oberfläche folgt der WordPress-Sprache (oder der Sprache Ihres Profils):
+Englisch, Französisch, Spanisch, Deutsch, Italienisch. Regionale Varianten
+(de_CH, de_AT, fr_CA ...) verwenden die Hauptsprache. eBay-Angebote bleiben in
+der Sprache der Texte, die Sie eingeben.
+
+
+9. BEI PROBLEMEN
+----------------
+  - Die Meldung von eBay erscheint in der Box „eBay“ des Produkts und in der
+    Spalte „eBay“ der Produktliste.
+  - Protokoll: WooCommerce > Status > Protokolle, Quelle „wc-ebay-connector“.
+  - Aufgaben: WooCommerce > Status > Geplante Aktionen, Suche „wcec“.
+  - Debug-Modus: WooCommerce > Export to eBay > Tab Fehlersuche. „Jeden
+    Austausch mit eBay und der EZB ausführlich protokollieren“ ankreuzen und
+    eine Dauer wählen (1 Stunde, 24 Stunden, 7 Tage oder bis zur Deaktivierung):
+    Jede Anfrage und Antwort wird in das Protokoll „wc-ebay-connector-debug“
+    geschrieben. Schlüssel, Tokens und personenbezogene Daten der Käufer werden
+    maskiert. Der Modus schaltet sich nach Ablauf der gewählten Dauer selbst ab.
+  - Diagnosebericht: im selben Tab, Schaltfläche „Diagnosebericht
+    herunterladen“ (Textdatei ohne Schlüssel und Tokens, zum Anhängen an eine
+    Supportanfrage).
+  - Bei einer Website mit wenigen Besuchern beim Hoster einen echten Cronjob
+    für WordPress einrichten lassen.
+
+
+10. AKTUALISIEREN UND ENTFERNEN
+-------------------------------
+  - Aktualisieren: Plugins > Neues Plugin hinzufügen > neue ZIP-Datei hochladen,
+    dann „Aktuelle Version durch hochgeladene Version ersetzen“. Die
+    Einstellungen bleiben erhalten.
+  - Deaktivieren stoppt die Synchronisierung; die Angebote bleiben online.
+  - Löschen entfernt Einstellungen und Schlüssel; die Produktdaten bleiben erhalten.
+
+Ausführliche Anleitung (auf Französisch): README.md im selben Ordner.
+Versionsverlauf (auf Französisch): CHANGELOG.md im selben Ordner.
